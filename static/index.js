@@ -16,7 +16,7 @@ window.onload = () => {
 			let formData = new FormData();
 			formData.append('image' , input.files[0]);
 			$.ajax({
-				url: "http://192.168.8.112:8080/detectObject", 
+				url: "http://192.168.1.5:8080/detectObject", 
 				// fix below to your liking
 				// url: "http://xxx.xxx.xxx.xxx:8080/detectObject", 
 				type:"POST",
