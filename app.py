@@ -35,14 +35,7 @@ def mask_image():
     englishtext = text
     hinditext = convert_lang(text)
 
-    """
-    rawBytes = io.BytesIO()
-    img = Image.fromarray(img.astype("uint8"))
-    img.save(rawBytes,"JPEG")
-    rawBytes.seek(0)
-    img_base64 = base64.b64encode(rawBytes.read())
-    return jsonify({'status':str(img_base64)})
-    """
+    
     bufferedBytes = io.BytesIO()
     img_base64 = Image.fromarray(img)
     img_base64.save(bufferedBytes, format="JPEG")
